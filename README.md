@@ -62,3 +62,4 @@ Build one patch from an empty grid before touching any preset. Draw the oscillat
 u-he and Zebra are trademarks of u-he Software GmbH. This page is an independent fan write up, not an official release, and the views expressed are the fictional user's own.
 
 <!-- m:edf21506dc -->
+
